@@ -3,29 +3,29 @@
 class Vmr < Formula
   desc "Cross-platform SDK version manager"
   homepage "https://github.com/gvcgo/version-manager"
-  version "0.8.6"
+  version "0.8.7"
 
   on_macos do
     on_arm do
-      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-aarch64-apple-darwin.tar.xz"
-      sha256 "9d06d476b38cda18ffc8fe30bc02794c87616c79c738cec8ba0c23728ab631fc"
+      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.7/vmr-aarch64-apple-darwin.tar.xz"
+      sha256 "f0ffcbc171b363433c098ce9a4a13abc45545a21dfcf9432ebe292094da50bbe"
     end
 
     on_intel do
-      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-x86_64-apple-darwin.tar.xz"
-      sha256 "a702604d9d3af9703d1b5fa4af6f6d80dfd8b18552b9fae6ecdd2528bec7f0f5"
+      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.7/vmr-x86_64-apple-darwin.tar.xz"
+      sha256 "58bbbcb01b03a11a235adfc4b8b23a539b8af34071b6ebdd220fb558bc1d58bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "87c60b4b17cfc9d806d476a780f523d014796cf1c5d136534c72690102448359"
+      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.7/vmr-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "abc58459961c22c08887e4bbcaeb4260cd8af8ccbfb68259eef306d31234fc50"
     end
 
     on_intel do
-      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.6/vmr-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b5997795d08d769394ea5b2f825ed292c59ced903844b1abb2af26950e79161c"
+      url "https://github.com/gvcgo/version-manager/releases/download/v0.8.7/vmr-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b6a123aeeaef85bfb46032b3f2a59525f0d0cceffeedf161f2f6fd482ec02ef2"
     end
   end
 
